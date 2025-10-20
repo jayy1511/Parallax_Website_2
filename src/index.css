@@ -491,3 +491,17 @@ button:active{ transform: translateY(1px); }
 .reveal.is-visible{
   opacity:1; transform:none;
 }
+
+/* Left-anchored layout for sections */
+.section .container{
+  width: min(1100px, 92vw);
+  /* push content to the left, keep a comfy left gutter */
+  margin-left: clamp(1rem, 6vw, 4rem);
+  margin-right: 0;        /* stop centering */
+}
+
+/* make the inner cards/panels align to the left edge of the container */
+.about .card,
+.contact .panel{
+  margin-left: 0;
+}
